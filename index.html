@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arinav Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div id="themeToggle" class="theme-toggle">☀️</div>
+    <button class="nav-btn" data-section="home">🏠 Home</button>
+    <button class="nav-btn" data-section="games">🎮 Games</button>
+    <button class="nav-btn" data-section="about">ℹ️ About</button>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+    <h1 class="heading">
+      <span id="name"></span><span id="projects"></span>
+    </h1>
+
+    <!-- Sections -->
+    <div id="home" class="content-section active">
+      <p>Welcome to <strong>ARINAV PROJECTS 🚀</strong>! Explore games & knowledge.</p>
+      <p> Made by !<strong>Arinav </strong></p>
+      <p><strong>TX_ARI_07</strong> Follow us on <strong>Instagram</strong>and<strong>Youtube</strong></p>
+    </div>
+
+    <!-- Games -->
+    <div id="games" class="content-section">
+      <h2>🎮 Fun Mini Games</h2>
+      <div class="game-tabs">
+        <button data-game="game1">Clicker</button>
+        <button data-game="game2">Dice Roll</button>
+        <button data-game="game3">Guess Number</button>
+        <button data-game="game4">Move Box</button>
+        <button data-game="game5">Memory</button>
+        <button data-game="game6">RPS</button>
+      </div>
+
+      <div class="game-card">
+        <div id="game1" class="game active">
+          <button id="clickBtn">Click Me</button>
+          <p>Clicks: <span id="clickCount">0</span></p>
+        </div>
+
+        <div id="game2" class="game">
+          <button id="rollDice">Roll Dice</button>
+          <p>Result: <span id="diceResult">-</span></p>
+        </div>
+
+        <div id="game3" class="game">
+          <input type="number" id="guessInput" placeholder="Guess 1-10">
+          <button id="checkGuess">Check</button>
+          <p id="guessMsg"></p>
+        </div>
+
+        <div id="game4" class="game">
+          <div id="moveBox" class="move-box"></div>
+          <p>Use Arrow Keys to move the box.</p>
+        </div>
+
+        <div id="game5" class="game">
+          <div id="memoryGrid" class="memory-grid"></div>
+        </div>
+
+        <div id="game6" class="game">
+          <button class="rps" data-choice="rock">🪨 Rock</button>
+          <button class="rps" data-choice="paper">📄 Paper</button>
+          <button class="rps" data-choice="scissors">✂️ Scissors</button>
+          <p id="rpsResult"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- About -->
+    <div id="about" class="content-section">
+      <h2>🔬 Science & Tech Knowledge</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>🚀 Space</h3>
+          <p>NASA’s Artemis program aims to land humans on the Moon again by 2026.</p>
+        </div>
+        <div class="about-card">
+          <h3>🤖 AI</h3>
+          <p>Artificial Intelligence powers self-driving cars, ChatGPT, and future robots.</p>
+        </div>
+        <div class="about-card">
+          <h3>⚛ Quantum</h3>
+          <p>Quantum computers solve problems millions of times faster than classical ones.</p>
+        </div>
+        <div class="about-card">
+          <h3>🔋 Energy</h3>
+          <p>Fusion promises almost unlimited clean power, replicating the Sun’s process.</p>
+        </div>
+        <div class="about-card">
+          <h3>🌐 Future Tech</h3>
+          <p>From flying cars to brain–computer links, the future is closer than you think.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
